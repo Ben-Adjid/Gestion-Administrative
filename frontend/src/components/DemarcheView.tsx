@@ -173,8 +173,9 @@ export default function DemarcheView({ initial }: { initial: LocalizedDemarche }
           </div>
           <div className="rounded-xl border border-slate-200 bg-white p-4 print:p-2">
             <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('fiche.delay')}</p>
-            <p className="mt-2 flex items-center gap-2 text-lg font-bold text-slate-900 print:mt-1 print:text-base">
-              <Clock3 size={18} aria-hidden="true" className="print:hidden" /> {demarche.processing_time || t('catalog.delay_unknown')}
+            <p className="mt-2 flex items-start gap-2 text-lg font-bold text-slate-900 print:mt-1 print:text-base">
+              <Clock3 size={18} aria-hidden="true" className="mt-1 shrink-0 print:hidden" />
+              <span className="min-w-0">{demarche.processing_time || t('catalog.delay_unknown')}</span>
             </p>
           </div>
           <div className="rounded-xl border border-slate-200 bg-white p-4 print:p-2">
@@ -244,7 +245,7 @@ export default function DemarcheView({ initial }: { initial: LocalizedDemarche }
         </div>
 
           {/* Mention de vérification : affichée en bas de la fiche (cahier des charges §13.4) */}
-          <p className={`mx-5 mb-6 sm:mx-7 rounded-lg px-3 py-2 text-sm print:mt-3 print:border print:border-slate-400 print:bg-transparent print:text-xs ${verification === 'ok' ? 'bg-emerald-50 text-emerald-900' : 'bg-amber-50 text-amber-900'}`}>
+          <p className={`border-t px-5 py-4 text-sm sm:px-7 print:mt-3 print:border print:border-slate-400 print:bg-transparent print:text-xs ${verification === 'ok' ? 'border-emerald-200 bg-emerald-50 text-emerald-900' : 'border-amber-200 bg-amber-50 text-amber-900'}`}>
             <strong>
               {verification === 'never'
                 ? t('fichex.verif_never')

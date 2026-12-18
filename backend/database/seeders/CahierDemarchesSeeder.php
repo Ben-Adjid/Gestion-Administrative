@@ -84,11 +84,8 @@ class CahierDemarchesSeeder extends Seeder
             foreach ($records as $record) {
                 $slug = $record['slug'] ?? Str::slug($record['title']);
                 $summary = "Démarche administrative au Tchad : {$record['title']}.";
-                $description = sprintf(
-                    'Fiche extraite du cahier des charges DemarchesTchad v2.0, fiche n°%d (page %d). Les pièces, conditions et étapes ci-dessous reprennent le document. Les informations peuvent évoluer et sont à confirmer auprès du service compétent.',
-                    $record['number'],
-                    $record['source_page']
-                );
+                // Pas de texte d'introduction : la fiche affiche le résumé à la place de la description vide.
+                $description = '';
                 $existing = Demarche::withTrashed()->where('slug', $slug)->first();
                 // Empreinte de la fiche source : seule une modification du cahier réécrit la fiche.
                 $sourceHash = hash('sha256', json_encode($record, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE));

@@ -96,8 +96,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="px-4 py-12 sm:px-8 lg:px-10">
-        <div className="mx-auto max-w-7xl">
+      <section className="py-12">
+        <div className="mx-auto max-w-7xl px-4 sm:px-8 lg:px-10">
           <div className="flex flex-col gap-5 rounded-3xl bg-gradient-to-br from-blue-900 to-blue-700 p-7 text-white shadow-lg sm:flex-row sm:items-center sm:justify-between sm:p-10">
             <div>
               <h2 className="text-2xl font-bold sm:text-3xl">{t('mycase.title')}</h2>
@@ -187,8 +187,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="px-4 pb-6 sm:px-8 lg:px-10">
-        <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-2">
+      <section className="pb-6">
+        <div className="mx-auto grid max-w-7xl gap-5 px-4 sm:px-8 lg:grid-cols-2 lg:px-10">
           <div className="rounded-[2rem] bg-blue-950 p-8 text-white sm:p-10">
             <BellRing size={28} aria-hidden="true" className="text-amber-300" />
             <h2 className="mt-4 text-2xl font-bold sm:text-3xl">{t('home.space_title')}</h2>

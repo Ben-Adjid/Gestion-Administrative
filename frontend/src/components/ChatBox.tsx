@@ -68,7 +68,7 @@ export default function ChatBox() {
         type="button"
         onClick={() => setOpen(true)}
         aria-label={t('chat.open')}
-        className="fixed bottom-5 end-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-blue-700 via-yellow-500 to-red-600 text-white shadow-xl transition hover:scale-105 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-blue-700 print:hidden"
+        className="fixed bottom-4 end-4 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-blue-700 via-yellow-500 to-red-600 text-white shadow-xl transition hover:scale-105 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-blue-700 print:hidden"
       >
         <MessageCircle aria-hidden="true" size={26} />
       </button>

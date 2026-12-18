@@ -13,7 +13,7 @@ const CONTENT: Record<Lang, {
 }> = {
   fr: {
     title: 'Règles communes à toutes les démarches',
-    intro: 'Ces règles s’appliquent à l’ensemble du catalogue. Elles viennent du cahier des charges DemarchesTchad v2.0.',
+    intro: 'Ces règles s’appliquent à l’ensemble du catalogue.',
     common: 'Règles transversales', minors: 'Règles spécifiques aux mineurs', foreigners: 'Règles spécifiques aux étrangers au Tchad', rule: 'Règle',
     rules: [
       { title: 'Validité des pièces d’identité', text: 'Toute CNI ou passeport présenté doit être en cours de validité. Une pièce expirée est systématiquement refusée, même si le demandeur peut prouver son identité autrement.' },
@@ -40,7 +40,7 @@ const CONTENT: Record<Lang, {
   },
   en: {
     title: 'Rules common to all procedures',
-    intro: 'These rules apply to the whole catalogue. They come from the DemarchesTchad specifications v2.0.',
+    intro: 'These rules apply to the whole catalogue.',
     common: 'Cross-cutting rules', minors: 'Specific rules for minors', foreigners: 'Specific rules for foreigners in Chad', rule: 'Rule',
     rules: [
       { title: 'Validity of identity documents', text: 'Any national ID card or passport presented must be valid. An expired document is always refused, even if the applicant can prove their identity otherwise.' },
@@ -67,7 +67,7 @@ const CONTENT: Record<Lang, {
   },
   ar: {
     title: 'القواعد المشتركة لجميع الإجراءات',
-    intro: 'تنطبق هذه القواعد على الفهرس كله، وهي مأخوذة من دفتر شروط DemarchesTchad v2.0.',
+    intro: 'تنطبق هذه القواعد على الفهرس كله.',
     common: 'القواعد العامة', minors: 'قواعد خاصة بالقاصرين', foreigners: 'قواعد خاصة بالأجانب في تشاد', rule: 'القاعدة',
     rules: [
       { title: 'صلاحية وثائق الهوية', text: 'يجب أن تكون بطاقة التعريف الوطنية أو جواز السفر المقدَّمة سارية المفعول. تُرفض الوثيقة المنتهية دائمًا، حتى لو أمكن لصاحب الطلب إثبات هويته بوسيلة أخرى.' },

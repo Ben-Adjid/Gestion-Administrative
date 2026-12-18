@@ -65,7 +65,7 @@ export const Navbar = () => {
   return (
     <header className="sticky top-0 z-50 print:hidden border-b border-slate-200/80 bg-white/95 shadow-sm shadow-slate-900/[0.03] backdrop-blur-xl">
       <div className="h-1 bg-gradient-to-r from-blue-800 via-amber-400 to-red-600" />
-      <div className="mx-auto max-w-7xl px-4 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-[90rem] px-4 sm:px-8 lg:px-10">
         <div className="flex h-[4.5rem] items-center justify-between gap-4">
           <Link href="/" className="group flex items-center gap-3" aria-label={`DemarchesTchad — ${t('nav.home')}`}>
             <img src="/icon.svg" alt="" aria-hidden="true" width={40} height={40} className="h-10 w-10 rounded-xl shadow-md shadow-blue-900/15 transition group-hover:scale-105" />
@@ -74,7 +74,7 @@ export const Navbar = () => {
             </span>
           </Link>
 
-          <nav className="hidden items-center gap-1 xl:flex" aria-label={t('nav.main')}>
+          <nav className="hidden items-center gap-1 min-[1360px]:flex" aria-label={t('nav.main')}>
             {LINKS.map(({ href, key }) => (
               <Link
                 key={href}
@@ -97,7 +97,7 @@ export const Navbar = () => {
             )}
             <Link
               href="/demarches"
-              className="ms-2 inline-flex items-center gap-2 rounded-xl bg-blue-800 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-900"
+              className="ms-2 inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-blue-800 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-900"
             >
               {t('nav.catalog')} <ArrowUpRight size={16} aria-hidden="true" className="rtl:-scale-x-100" />
             </Link>
@@ -108,7 +108,7 @@ export const Navbar = () => {
             aria-label={mobileMenuOpen ? t('nav.close_menu') : t('nav.open_menu')}
             aria-expanded={mobileMenuOpen}
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="rounded-xl p-2.5 text-slate-700 transition hover:bg-slate-100 xl:hidden"
+            className="rounded-xl p-2.5 text-slate-700 transition hover:bg-slate-100 min-[1360px]:hidden"
           >
             {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
@@ -122,7 +122,7 @@ export const Navbar = () => {
         )}
 
         {mobileMenuOpen && (
-          <nav className="space-y-1 border-t border-slate-100 pb-4 pt-3 xl:hidden" aria-label={t('nav.main')}>
+          <nav className="space-y-1 border-t border-slate-100 pb-4 pt-3 min-[1360px]:hidden" aria-label={t('nav.main')}>
             {MOBILE_LINKS.map(({ href, key }) => (
               <Link key={href} href={href} aria-current={isActive(pathname, href) ? 'page' : undefined} className={`block rounded-xl px-4 py-3 text-base font-medium transition hover:bg-blue-50 hover:text-blue-800 ${isActive(pathname, href) ? 'bg-blue-50 text-blue-800' : 'text-slate-700'}`}>
                 {t(key)}

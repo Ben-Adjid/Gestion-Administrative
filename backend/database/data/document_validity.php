@@ -151,10 +151,10 @@ return [
             'تقديم طلب جديد لدى مديرية الهجرة أو محافظة الحدود.',
         ],
         'notes' => [
-            'Validité d’un an à partir de la délivrance, selon l’exigence de l’équipe (cahier des charges v2.0). Non confirmée par une source officielle.',
-            'Valid one year from issue, per the team’s requirement (specifications v2.0). Not confirmed by an official source.',
-            'صالح لمدة سنة من تاريخ الإصدار، حسب متطلب الفريق (دفتر الشروط v2.0). غير مؤكد بمصدر رسمي.',
+            'Validité d’un an à partir de la délivrance, selon l’exigence de l’équipe. Non confirmée par une source officielle.',
+            'Valid one year from issue, per the team’s requirement. Not confirmed by an official source.',
+            'صالح لمدة سنة من تاريخ الإصدار، حسب متطلب الفريق. غير مؤكد بمصدر رسمي.',
         ],
-        'source_label' => 'Cahier des charges v2.0, page 8 (exigence de l’équipe)', 'source_url' => null, 'source_date' => null, 'verified_on' => null,
+        'source_label' => 'Exigence de l’équipe', 'source_url' => null, 'source_date' => null, 'verified_on' => null,
     ],
 ];
