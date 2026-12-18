@@ -42,9 +42,7 @@ export default function MyCaseAndJourneysPage() {
         <h2 id="step-situation" className="flex items-center gap-3 text-lg font-bold text-slate-900">
           <span className={stepBadge} aria-hidden="true">2</span> {t('casx.step_situation')}
         </h2>
-        <p className="mt-1 flex items-center gap-2 text-sm text-slate-600">
-          <span className={`${stepBadge} h-6 w-6 text-xs`} aria-hidden="true">3</span> {t('casx.result_hint')}
-        </p>
+        <p className="mt-1 text-sm text-slate-600">{t('casx.result_hint')}</p>
 
         {!loaded && <ListSkeleton grid rows={6} className="mt-4" />}
         <ul className="mt-4 grid gap-4 sm:grid-cols-2">

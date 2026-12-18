@@ -64,7 +64,11 @@ class AdminDemarcheControllerFull extends Controller
         }
 
         $before = $demarche->only(self::SNAPSHOT_FIELDS);
-        $restorable = array_diff_key($entry->old_values, array_flip(['status']));
+        // Liste blanche : seuls les champs de contenu de la fiche sont restaurables (jamais slug, statut, identifiants…).
+        $restorable = array_intersect_key($entry->old_values, array_flip(array_diff(self::SNAPSHOT_FIELDS, ['status'])));
+        if ($restorable === []) {
+            return response()->json(['message' => 'Cette entrée ne contient aucun champ restaurable.'], 422);
+        }
         $demarche->update($restorable + ['updated_by' => $request->user()->id]);
         $this->log($request, 'restore_demarche', "Restauration de la démarche « {$demarche->title} » (version du {$entry->created_at})", $demarche, $before, $demarche->only(self::SNAPSHOT_FIELDS));
 
@@ -179,7 +183,8 @@ class AdminDemarcheControllerFull extends Controller
 
         // Tri
         $perPage = min(max((int) $request->query('per_page', 15), 1), 50);
-        $query->latest();
+        // Tri stable : sans l'identifiant, des fiches créées la même seconde changent de page d'un appel à l'autre.
+        $query->latest('created_at')->orderByDesc('id');
         $demarches = $query->paginate($perPage);
 
         return response()->json([
